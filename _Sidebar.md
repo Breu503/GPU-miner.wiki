@@ -1,0 +1,1 @@
+# https://github.com/Breu503/GPU-miner.wiki.git
